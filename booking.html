@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | Calaawi Garage</title>
+    <link rel="stylesheet" href="css/styles.css">
+      <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+
+        <div class="logo">
+<i class="fa-solid fa-car"></i>
+<h2>Calaawi <span>Garage</span></h2>
+</div>
+
+        <nav>
+            <ul>
+               
+              <li><a href="index.html" class="active">Home</a></li>
+
+               <li><a href="about.html">About</a></li>
+
+               <li><a href="services.html">Services</a></li>
+
+               <li><a href="gallery.html">Gallery</a></li>
+
+               <li><a href="booking.html">Booking</a></li>
+
+              <li><a href="help.html">Help</a></li>
+
+               <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="call-btn">
+
+<a href="tel:0612345678">Call Us: 0612345678</a>
+
+</div>
+    </header>
+<main>
+    <!-- Booking Section -->
+    <section class="booking-section">
+        <h2>Book Your Appointment</h2>
+        <p>Fill in the form below to make a booking</p>
+
+        <div class="booking-container">
+
+            <form action="" method="post" class="booking-form">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+
+                <label for="service">Select Service</label>
+                <select id="service" name="service" required>
+                    <option value="">-- Choose Service --</option>
+                    <option value="consultation">Consultation</option>
+                    <option value="maintenance">Maintenance</option>
+                    <option value="repair">Repair</option>
+                    <option value="installation">Installation</option>
+                </select>
+
+                <label for="date">Booking Date</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="message">Additional Notes</label>
+                <textarea id="message" name="message" rows="5" placeholder="Write any details..."></textarea>
+
+                <button type="submit">Confirm Booking</button>
+
+            </form>
+
+            <!-- Info Box -->
+            <div class="booking-info">
+                <h3>Booking Information</h3>
+                <p> Fast confirmation within 24 hours</p>
+                <p> Secure and reliable service</p>
+                <p> 24/7 customer support</p>
+                <p> Easy cancellation option</p>
+            </div>
+
+        </div>
+    </section>
+</main>
+    <!-- Footer -->
+    <footer>
+       <p>&copy; 2026 Calaawi Garage | All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
